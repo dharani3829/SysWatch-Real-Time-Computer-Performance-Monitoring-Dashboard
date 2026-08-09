@@ -1,0 +1,2 @@
+# SysWatch-Real-Time-Computer-Performance-Monitoring-Dashboard
+SysWatch – Real-Time Computer Performance Monitoring Dashboard  SysWatch is a real-time computer performance monitoring dashboard designed to track and visualize important system resources efficiently. The system continuously monitors parameters such as CPU usage, memory/RAM utilization, disk usage, network activity, and system processes.  
